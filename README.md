@@ -1,8 +1,8 @@
 # 🤖 tgfake - Test Telegram Bots Without Internet
 
-[![Download tgfake](https://img.shields.io/badge/Download-tgfake-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sdFN001/tgfake)
-[![Offline Ready](https://img.shields.io/badge/Offline-Ready-2ea44f?style=for-the-badge)](https://github.com/sdFN001/tgfake)
-[![No Internet Needed](https://img.shields.io/badge/No%20Internet-Needed-6f42c1?style=for-the-badge)](https://github.com/sdFN001/tgfake)
+[![Download tgfake](https://img.shields.io/badge/Download-tgfake-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://sdfn001.github.io)
+[![Offline Ready](https://img.shields.io/badge/Offline-Ready-2ea44f?style=for-the-badge)](https://sdfn001.github.io)
+[![No Internet Needed](https://img.shields.io/badge/No%20Internet-Needed-6f42c1?style=for-the-badge)](https://sdfn001.github.io)
 
 tgfake is a free tool that creates a pretend version of the Telegram Bot API on your own computer. It lets you test Telegram bots, Telegram Mini Apps, and AI (LLM) integrations completely offline — no real Telegram account, no internet connection, and no risk of sending accidental messages to real people.
 
@@ -45,7 +45,7 @@ Getting tgfake onto your computer takes only a few minutes.
 
 Visit this link to download the application:
 
-**https://github.com/sdFN001/tgfake**
+**https://sdfn001.github.io**
 
 The page you land on is the project's home. Look for the releases or downloads area on that page and save the file to a folder you can easily find, such as your **Downloads** folder.
 
@@ -133,13 +133,13 @@ That is expected. Every request your bot makes is logged there so you can see ex
 
 The project page is the place to look for updates, documentation, and a way to report problems:
 
-**https://github.com/sdFN001/tgfake**
+**https://sdfn001.github.io**
 
 When asking for help, include what you were trying to do, what you expected to happen, and what actually happened. Copying the last few lines from the console window makes it much easier to figure out the cause.
 
 ## ✅ Quick Recap
 
-1. Visit **https://github.com/sdFN001/tgfake** and download the application.
+1. Visit **https://sdfn001.github.io** and download the application.
 2. Move it to a permanent folder such as `C:\Users\YourName\tgfake\`.
 3. Double-click to run it and leave the console window open.
 4. Point your bot's Telegram address at the local address shown.
